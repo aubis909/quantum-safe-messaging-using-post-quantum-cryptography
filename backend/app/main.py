@@ -9,7 +9,7 @@ falcon_pubkeys = {}  # user_id -> Falcon public key (Uint8Array as list)
 # Allow CORS for development
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],  # replace with frontend URL in production
+    allow_origins=["*"],  # replace with frontend URL in production
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

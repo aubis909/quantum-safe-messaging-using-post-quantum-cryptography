@@ -1,0 +1,13 @@
+config:
+  target: "ws://localhost:8000"
+  phases:
+    - duration: 30
+      arrivalRate: 50   # 50 new users per second
+  engines:
+    ws: {}
+
+scenarios:
+  - engine: ws
+    flow:
+      - connect:
+          url: "/ws/testuser{{ $randomNumber(1,10000) }}"
